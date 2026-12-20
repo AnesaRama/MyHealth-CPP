@@ -50,3 +50,13 @@ Testi përdor skedarë të përkohshëm dhe të dhëna fiktive; kontrollon të k
 
 ## Projekti 5
 Diagrami i rrjedhës së programit për Grupin 5(3) gjendet në skedarin Grupi5(3).drawio dhe mund të hapet në https://app.diagrams.net/.
+
+
+## Si të kontribuoni
+
+1. Klononi projektin me git clone.
+2. Përditësoni kopjen lokale me git pull.
+3. Krijoni një branch për ndryshimet.
+4. Ruani ndryshimet me git add dhe git commit.
+5. Dërgoni ndryshimet me git push.
+6. Hapni një Pull Request për shqyrtim dhe bashkim në main.
