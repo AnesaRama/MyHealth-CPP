@@ -37,7 +37,7 @@ Windows PowerShell: `.\myhealth.exe`
 Çdo modul ka nënmenunë e vet. Opsioni 0 në nënmenu kthen përdoruesin te menuja kryesore. Regjistrimet ruhen menjëherë në skedarët activity.log, nutrition.log, sleep.log, health.log dhe reminders.log. Mesatarja e gjumit përdor deri në shtatë datat më të fundit të regjistruara; nëse një datë përsëritet, merret regjistrimi i fundit. Nuk presupozon se datat janë të njëpasnjëshme.
 
 ## Struktura dhe bashkëpunimi
-main.cpp lidh menunë; Common.h përmban inputin, validimin dhe skedarët; Modules.h deklaron funksionet e moduleve. Katër skedarët .cpp realizojnë katër module të pavarura. Udhëzimet për kontribut, GitHub, branch, commit, review dhe merge gjenden në docs/Udhezues_GitHub_MyHealth.md.
+main.cpp lidh menunë kryesore; Common.h përmban validimin dhe ruajtjen e të dhënave; Modules.h deklaron funksionet e moduleve. Katër modulet janë bashkuar në main përmes Pull Requests në GitHub.
 
 ## Testimi
 Pas kompilimit, nëse keni Python 3 (vetëm për testim; aplikacioni është tërësisht C++):
@@ -49,4 +49,4 @@ Në Windows mund të përdorni `python tests/test_demo.py myhealth.exe`.
 Testi përdor skedarë të përkohshëm dhe të dhëna fiktive; kontrollon të katër modulet, hyrjet e pasakta, ruajtjen, historikun dhe rihapjen.
 
 ## Projekti 5
-Hapni docs/GrupiX_MyHealth.drawio në diagrams.net. Zëvendësoni emrin me Grupi[numri].drawio sipas kriterit të profesorit.
+Diagrami i rrjedhës së programit për Grupin 5(3) gjendet në skedarin Grupi5(3).drawio dhe mund të hapet në https://app.diagrams.net/.
